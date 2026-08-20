@@ -7,9 +7,11 @@ public class FromUser {
         Scanner sc = new Scanner(System.in);
 
         System.out.print("Enter no of Rows : ");
+        
         int row = sc.nextInt();
 
         System.out.print("Enter no of Columns : ");
+        
         int column = sc.nextInt();
 
         int[][] numbers = new int[row][column];
@@ -18,7 +20,9 @@ public class FromUser {
 
         
         for (int i = 0; i < row; i++) {
+            
             for (int j = 0; j < column; j++) {
+                
                 numbers[i][j] = sc.nextInt();
             }
         }
@@ -27,7 +31,9 @@ public class FromUser {
 
         
         for (int i = 0; i < row; i++) {
+            
             for (int j = 0; j < column; j++) {
+                
                 System.out.print(numbers[i][j] + " ");
             }
             System.out.println();
